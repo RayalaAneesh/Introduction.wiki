@@ -24,3 +24,8 @@ Git push
 ====================
 Code from the local repository is being pushed to the git repository in our case it is 'Introduction.git'
 ![push](https://github.com/RayalaAneesh/Introduction/blob/master/Documentation/git_push.png)
+
+index.html output
+====================
+This is the output screenshot of index.html
+![index.html](https://github.com/RayalaAneesh/Introduction/blob/master/Documentation/Index_output.png)
